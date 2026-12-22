@@ -15,6 +15,5 @@ python:
   install:
     - requirements: docs/requirements.txt
 
-# Build PDF 
 formats:
-  - pdf
+    - pdf

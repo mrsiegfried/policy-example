@@ -1,10 +1,10 @@
-"""Sphinx settings for the travel policy example site."""
+"""Sphinx settings for the Mines Financial Policies example site."""
 
 import os
 
-project = "Mines Policy Example"
-author = "m.r. siegfried"
-copyright = "policy text belongs to its original publisher"
+project = "Mines Financial Policies (unofficial)"
+author = "M.R. Siegfied"
+copyright = "policy text belongs to its original publisher (mines.edu)"
 
 extensions = ["myst_parser", "sphinx_rtd_theme"]
 source_suffix = {".md": "markdown"}
