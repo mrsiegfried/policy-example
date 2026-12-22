@@ -1,0 +1,29 @@
+.unofficial {
+  padding: 10px 14px;
+  margin-bottom: 24px;
+  background: #fff4d6;
+  border: 1px solid #e3c878;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Let table text wrap instead of scrolling sideways. */
+.wy-table-responsive table td,
+.wy-table-responsive table th {
+  white-space: normal;
+}
+
+/* The policy numbers its lists i, ii, iii. The theme would show 1, 2, 3. */
+.rst-content ol.lowerroman > li {
+  list-style: lower-roman;
+}
+
+/* One list, in 5.4.3.5.1, uses (i), (ii), (iii). */
+@counter-style paren-roman {
+  system: extends lower-roman;
+  prefix: "(";
+  suffix: ") ";
+}
+.rst-content ol.paren > li {
+  list-style: paren-roman;
+}

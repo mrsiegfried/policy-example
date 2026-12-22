@@ -1,0 +1,15 @@
+{% extends "!layout.html" %}
+
+{# Keeps this example out of search engines, so nobody mistakes it for the official policy. #}
+{% block extrahead %}
+<meta name="robots" content="noindex">
+{{ super() }}
+{% endblock %}
+
+{# Label shown at the top of every page. #}
+{% block document %}
+<p class="unofficial"><strong>Example only, not an official Mines site.</strong>
+Policy text is from the November 2024 PDF of Financial Policies, Chapter 5. For the policy in force, use the
+<a href="https://policylibrary.mines.edu/financial-policies-chapter-5/">Mines Policy Library</a>.</p>
+{{ super() }}
+{% endblock %}
