@@ -1,4 +1,4 @@
-# Travel policy
+# Travel Policy
 
 What Mines employees, students and guests can be reimbursed for when they travel, and what they need to do before and after a trip. Use the search box to find a rule, or look it up in the {ref}`A to Z index <genindex>`.
 

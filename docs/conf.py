@@ -2,8 +2,8 @@
 
 import os
 
-project = "Travel policy docs"
-author = "Example site"
+project = "Mines Policy Example"
+author = "m.r. siegfried"
 copyright = "policy text belongs to its original publisher"
 
 extensions = ["myst_parser", "sphinx_rtd_theme"]
